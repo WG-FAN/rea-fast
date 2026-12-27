@@ -39,6 +39,8 @@
 
 ---
 
+> **不想用 Git？** 直接下载整包：[rea-fast-v2.3.1.zip](https://github.com/WG-FAN/rea-fast/releases/download/v2.3.1/rea-fast-v2.3.1.zip)（74 KB，解压即用）
+
 ## 30 秒上手
 
 ```bash
