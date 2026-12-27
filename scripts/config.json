@@ -1,0 +1,6 @@
+{
+  "servePort": 9471,
+  "serveTask": "REA_Serve",
+  "metadataByteLimit": 67108864,
+  "typeBatchSize": 20
+}
