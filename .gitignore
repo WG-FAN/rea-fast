@@ -1,0 +1,4 @@
+# 运行期产物
+rea-serve.log
+*.pid
+node_modules/
